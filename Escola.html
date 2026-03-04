@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Escola Futuro Digital</title>
+    <link rel="stylesheet" href="Escola.css">
+</head>
+<body>
+
+    <h1>Escola Futuro Digital</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Informações</h2>
+            <p><strong>Morada:</strong> Fernando Namora, Amadora</p>
+            <p><strong>Horário:</strong> Segunda a Sábado, 09h00 - 22h00</p>
+        </div>
+
+        <div class="card">
+            <h2>Aceder às T-Shirts</h2>
+            <label for="nif">Introduza o seu NIF:</label><br><br>
+            <input type="text" id="nif" maxlength="9">
+            <br><br>
+            <button onclick="validarNIF()">Entrar</button>
+            <p id="mensagem" style="color: red;"></p>  <!-- Mensagem de erro ou sucesso -->
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
